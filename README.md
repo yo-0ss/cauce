@@ -1,45 +1,61 @@
-📌 Proyecto SV-PIA
+# 📌 CAUCE — Sistema Web de Gestión de Ventas e Inventario
 
-Bienvenido al repositorio del sistema SV-PIA.
-Aquí encontrarás todo el código necesario para configurar, ejecutar y continuar el desarrollo del proyecto.
+**CAUCE** es una aplicación web full-stack diseñada para administrar el flujo de ventas, el control de inventario y la generación de reportes en tiempo real, integrando una base de datos relacional en MySQL con vistas y procedimientos almacenados.
 
-## 🚀 1. Clonar este repositorio
+## ✨ Funcionalidades principales
+
+- **Gestión de ventas:** Registro y consulta detallada de ventas y detalle de productos vendidos.
+- **Control de inventario:** Administración de catálogo de productos activos y ajustes de stock.
+- **Reportes automatizados:** Consultas optimizadas mediante vistas en MySQL (resumen de ventas por empleado y reportes detallados).
+- **Administración de usuarios:** Control de empleados y acceso al sistema.
+
+## 🛠️ Tecnologías utilizadas
+
+- **Backend:** Python (Flask), PyMySQL
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Base de datos:** MySQL (tablas relacionales, vistas, triggers y procedimientos almacenados)
+
+## ⚙️ Requisitos previos
+
+- Python 3.x
+- MySQL Server / MySQL Workbench
+
+## 🚀 Instalación y ejecución local
 
 Para obtener una copia local del proyecto, ejecuta en tu terminal:
 
-```
-git clone https://github.com/yo-0ss/SV-PIA.git
+```bash
+git clone https://github.com/yo-0ss/cauce.git
 ```
 
 ## 🗄️ 2. Importar la Base de Datos
 
 Abre MySQL Workbench
 
-Crea una base de datos llamada: equipo7
-
-Importa el archivo .sql
+Importa el archivo `cauce_bd.sql` (si no se crea automáticamente, crea primero un esquema llamado `cauce`).
 
 ## 🔑 3. Configurar credenciales de MySQL
 
-Edita el archivo donde se encuentra la conexión (conexion.py) y ajusta tus datos:
+Edita el archivo donde se encuentra la conexión (`conexion.py`) y ajusta tus datos:
 
 host="localhost"
 user="TU_USUARIO"
 password="TU_PASSWORD"
-database="piabd"
+database="cauce"
 
 ## 📦 4. Instalar dependencias
 
-Ejecuta:
-```
+Dentro de la carpeta del proyecto:
+
+```bash
 pip install -r requirements.txt
 ```
 
 ## ▶️ 5. Ejecutar el proyecto
 
-Dentro de la carpeta del proyecto:
+Ejecuta:
 
-```
+```bash
 python app.py
 ```
 
